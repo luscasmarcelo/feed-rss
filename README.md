@@ -1,1 +1,1 @@
-# feed-rss
+Aplicação de curadoria de notícias esportivas.
